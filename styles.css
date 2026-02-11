@@ -1,0 +1,15 @@
+/* Plugin styles go here.
+ *
+ * Obsidian uses CSS variables for theming. Use them to stay consistent
+ * with the user's theme:
+ *
+ *   var(--background-primary)
+ *   var(--background-secondary)
+ *   var(--text-normal)
+ *   var(--text-muted)
+ *   var(--interactive-accent)
+ *
+ * Prefix your classes with your plugin ID to avoid conflicts:
+ *
+ *   .my-obsidian-plugin-container { ... }
+ */
